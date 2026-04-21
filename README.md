@@ -10,6 +10,7 @@
 - pandas 2.2.3
 - scanpy 1.9.1
 - matplotlib 3.7.3
+
 ### How to run
 If you want to manually setup Vir3D, we recommend you to use Anaconda to build the runtime environment. The ESMFold setup is based on the [official ESM repository](https://github.com/facebookresearch/esm).
 
